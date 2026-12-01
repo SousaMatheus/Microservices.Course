@@ -1,12 +1,12 @@
 using PlatformService.Models;
 
-namespace PlatFormService.Data;
+namespace PlatformService.Data;
 
 public class PlatformRepo : IPlatformRepo
 {
     private readonly AppDbContext _db;
 
-    PlatformRepo(AppDbContext db)
+    public PlatformRepo(AppDbContext db)
     {
         _db = db;
     }
@@ -23,7 +23,7 @@ public class PlatformRepo : IPlatformRepo
         return _db.Platforms.ToList();
     }
 
-    public Platform GetPlatformById(int id)
+    public Platform? GetPlatformById(int id)
     {
         return _db.Platforms.FirstOrDefault(x => x.Id == id);
     }

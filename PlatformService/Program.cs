@@ -1,6 +1,5 @@
 using Microsoft.EntityFrameworkCore;
 using PlatformService.Data;
-using PlatFormService.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 

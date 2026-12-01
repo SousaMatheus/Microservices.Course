@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using PlatformService.Models;
 
-namespace PlatFormService.Data;
+namespace PlatformService.Data;
 
 public class AppDbContext : DbContext
 {
